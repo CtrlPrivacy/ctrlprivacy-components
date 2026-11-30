@@ -8,7 +8,7 @@ spring-boot = "4.2.0"
 # The release train built for this Spring Boot: 2026.0 is Boot 4.2.
 spring-cloud = "2026.0.0"
 # S3-compatible object storage (Cloudflare R2) for resource files.
-aws-sdk = "2.59.7"
+aws-sdk = "2.59.10"
 error-prone = "2.53.0"
 nullaway = "0.14.4"
 mapstruct = "1.6.3"
