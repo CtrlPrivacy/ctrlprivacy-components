@@ -33,9 +33,9 @@ fun catalogVersion(name: String) =
         ?: error("$name is missing from gradle/libs.versions.toml")
 
 dependencies {
-    implementation("com.diffplug.spotless:spotless-plugin-gradle:8.11.0")
-    implementation("net.ltgt.gradle:gradle-errorprone-plugin:5.1.1")
-    implementation("com.github.spotbugs.snom:spotbugs-gradle-plugin:6.5.13")
+    implementation("com.diffplug.spotless:spotless-plugin-gradle:8.12.0")
+    implementation("net.ltgt.gradle:gradle-errorprone-plugin:5.2.0")
+    implementation("com.github.spotbugs.snom:spotbugs-gradle-plugin:6.5.15")
     implementation("org.springframework.boot:spring-boot-gradle-plugin:${catalogVersion("spring-boot")}")
 }
 
